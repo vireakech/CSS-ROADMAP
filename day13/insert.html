@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background: #111827;
+        font-family: Arial, sans-serif;
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+    }
+
+    .card {
+        position: relative;
+        width: 350px;
+        height: 220px;
+        background: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800") center/cover;
+        border-radius: 15px;
+        overflow: hidden;
+    }
+
+    .overlay {
+        position: absolute;
+        inset:50px ;
+        border-radius:15px ;
+        background: rgba(0, 0, 0, 0.5);
+        display: grid;
+        place-items: center;
+        color: white;
+        font-size: 25px;
+    }
+    .overlay:hover {
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.5);
+        display: grid;
+        place-items: center;
+        color: white;
+        font-size: 25px;
+    }
+</style>
+</head>
+
+<body>
+
+    <div class="card">
+        <div class="overlay">
+            Hello World!
+        </div>
+    </div>
+
+</body>
+</html>
