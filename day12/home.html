@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinite Logo Animation</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #111;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        .logo-container {
+            width: 100%;
+            overflow: hidden;
+            padding: 50px 0;
+        }
+
+        .logo-track {
+            display: flex;
+            width: max-content;
+            animation: scroll 15s linear infinite;
+        }
+
+        .logo-group {
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+            gap: 80px;
+            padding-right: 80px;
+        }
+
+        .logo-group span {
+            font-size: 30px;
+            font-weight: bold;
+            white-space: nowrap;
+            color: #fff;
+        }
+
+        @keyframes scroll {
+            to {
+                transform: translateX(-50%);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="logo-container">
+
+        <div class="logo-track">
+
+            <div class="logo-group">
+                <span>GOOGLE</span>
+                <span>MICROSOFT</span>
+                <span>APPLE</span>
+                <span>AMAZON</span>
+                <span>META</span>
+                <span>GOOGLE</span>
+                <span>MICROSOFT</span>
+                <span>APPLE</span>
+                <span>AMAZON</span>
+                <span>META</span>
+            </div>
+
+            <div class="logo-group" aria-hidden="true">
+                <span>GOOGLE</span>
+                <span>MICROSOFT</span>
+                <span>APPLE</span>
+                <span>AMAZON</span>
+                <span>META</span>
+                <span>GOOGLE</span>
+                <span>MICROSOFT</span>
+                <span>APPLE</span>
+                <span>AMAZON</span>
+                <span>META</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
