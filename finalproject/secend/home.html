@@ -17,6 +17,9 @@
             --width:min(1400px,100%);
             --width-padding:20px;
         }
+        html{
+            scroll-behavior: smooth;
+        }
         body {
             font-family: "DM Sans", sans-serif;
             background:black;
@@ -31,18 +34,24 @@
         .ctn-navigation{
             width: min(1400px,100%);
             margin:0px auto;
-            padding: 20px;
-            
+            position: relative;
+
         }
         .nav-bar{
             display: flex;
             justify-content: space-between;
             align-items: center;
+            position: fixed;
+            width: min(1400px,100%);
+            z-index: 1000;
+            background-color: black;
+            top: 0;
+            padding: 20px;
         }
         .web-name{
             display: flex;
             align-items: center;
-            
+            animation: title-tran 2s ease-in-out infinite alternate;
             
             
         }
@@ -105,7 +114,10 @@
             padding: 5px 10px;
             justify-content: center;
             border: 1px solid rgb(183, 207, 0);
-            
+            transition: transform .1s ease-in-out;
+        }
+        .btn-nav:hover{
+            transform: scale(1.1);
         }
         .line{
             width: 2px;
@@ -192,6 +204,11 @@
             justify-content: center;
             font-weight: bold;
             letter-spacing: -0.5px;
+            transition: transform .1s ease-in-out ;
+        }
+        .explor:hover{
+            transform: scale(1.1);
+
         }
 
         .about-us{
@@ -205,8 +222,11 @@
             justify-content: center;
             font-weight: bold;
             letter-spacing: -0.5px;
+            transition: transform .1s ease-in-out ;
         }
-
+        .about-us:hover{
+            transform: scale(1.1);
+        }
         .img-cicle img{
             width: 600px;
             height: 100%;
@@ -284,6 +304,7 @@
             display: block;
             width: 400px;
             position: relative;
+            transition: transform .2s ease-in-out;
         }
         .building-text{
             position: absolute;
@@ -292,6 +313,7 @@
             left: 30px;
             text-transform: capitalize;
         }
+        
         .phone-text{
             position: absolute;
             bottom: 0;
@@ -312,20 +334,86 @@
             left: 30px;
             text-transform: capitalize;
         }
+        .phone-text svg{
+            position: absolute;
+            bottom: 5px;
+            right: -250px;
+            border: 1px solid white;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            padding: 5px;
+        }
+        .phone-text svg:hover,.product-text svg:hover ,
+        .building-text svg:hover ,.stone-text svg:hover{
+            background-color: rgba(255, 255, 255, 0.3);
+        }
+        .product-text svg{
+            position: absolute;
+            bottom: 5px;
+            right: -240px;
+            border: 1px solid white;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            padding: 5px;
+        }
+        .building svg{
+            position: absolute;
+            bottom: 5px;
+            right: -155px;
+            border: 1px solid white;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            padding: 5px;
+        }
+        .stone-text svg{
+            position: absolute;
+            bottom: 5px;
+            right: -220px;
+            border: 1px solid white;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            padding: 5px;
+        }
         .phone{
             display: block;
             width: 400px;
             position: relative;
+            transition: transform .2s ease-in-out;
+        }
+        .phone:hover,.building:hover,.product:hover,.stone:hover{
+            transform: translateY(-10px) ;
         }
         .product{
             display: block;
             width: 400px;
             position: relative;
+            transition: transform .2s ease-in-out;
         }
         .stone{
             display: block;
             width: 400px;
             position: relative;
+            transition: transform .2s ease-in-out;
+        }
+        @keyframes title-tran {
+            0%{
+                transform: translateY(-5px);
+            }
+            100%{
+                transform: translateY(5px);
+            }
+        }
+        @keyframes scaled{
+            from{
+                transform: scale(1);
+            }
+            to{
+                transform: scale(1.1);
+            }
         }
     </style>
 </head>
@@ -340,7 +428,7 @@
             <div class="line"></div>
             <ul>
                 <li>
-                    <a href="#">Work</a>
+                    <a href="#work">Work</a>
                     <a href="#">Services</a>
                     <a href="#">About</a>
                     <a href="#">Journal</a>
@@ -349,7 +437,7 @@
             </ul>
             <div class="btn-nav">
                 <p>Let's Talk</p>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="15px" width="18px" fill="white"><path d="M5.06,16L4,14.94L12.94,6H8V4.5h7.5V12H14V7.06L5.06,16Z"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="15px" width="18px" fill="rgb(183, 207, 0)"><path d="M5.06,16L4,14.94L12.94,6H8V4.5h7.5V12H14V7.06L5.06,16Z"/></svg>
             </div>
         </nav>
     </div>
@@ -389,7 +477,7 @@
             </div>
         </div>
     </section>
-    <section class="seclected-work">
+    <section id="work" class="seclected-work">
         <div class="work-wraper">
             <div class="work-text">
                 <p style="font-size: var(--font-title-size);text-transform: uppercase;font-weight: bold;">selected</p>
@@ -407,6 +495,7 @@
                         <div class="building-text">
                             <p style="font-weight: bold;font-size: 20px ;">aurora</p>
                             <p>brand identify/web design</p>
+                            <svg style="fill: var(--primary-color);" xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="15px" width="18px" fill="white"><path d="M5.06,16L4,14.94L12.94,6H8V4.5h7.5V12H14V7.06L5.06,16Z"/></svg>
                         </div>
                     </article>
                     <article class="product">
@@ -414,6 +503,7 @@
                         <div class="product-text">
                             <p style="font-weight: bold;font-size: 20px ;">zenith</p>
                             <p>product design</p>
+                            <svg style="fill: var(--primary-color);" xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="15px" width="18px" fill="white"><path d="M5.06,16L4,14.94L12.94,6H8V4.5h7.5V12H14V7.06L5.06,16Z"/></svg>
                         </div>
                     </article>
 
@@ -422,6 +512,7 @@
                         <div class="phone-text">
                             <p style="font-weight: bold;font-size: 20px ;">velocity</p>
                             <p>mobile app ui</p>
+                            <svg style="fill: var(--primary-color);" xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="15px" width="18px" fill="white"><path d="M5.06,16L4,14.94L12.94,6H8V4.5h7.5V12H14V7.06L5.06,16Z"/></svg>
                         </div>
                     </article>
                     <article class="stone">
@@ -429,6 +520,7 @@
                         <div class="stone-text">
                             <p style="font-weight: bold;font-size: 20px ;">monolith</p>
                             <p>creative direction</p>
+                            <svg style="fill: var(--primary-color);" xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="15px" width="18px" fill="white"><path d="M5.06,16L4,14.94L12.94,6H8V4.5h7.5V12H14V7.06L5.06,16Z"/></svg>
                         </div>
                     </article>
                 </div>
@@ -443,40 +535,6 @@
                 <p>from concept to launch, we provide end-to-end creative solutions to bring your ideas to life.</p>
                 <div class="btn-service">
                     <button>learn more</button>
-                    <svg style="fill: var(--primary-color);" xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="15px" width="18px" fill="white"><path d="M5.06,16L4,14.94L12.94,6H8V4.5h7.5V12H14V7.06L5.06,16Z"/></svg>
-                </div>
-            </div>
-            <div class="concept-sevice">
-                <div class="strategy">
-                    <p>01</p>
-                    <div class="strategy-text">
-                        <p>strategy</p>
-                        <p>Turn ideas into powerful strategies that drive real results.</p>
-                    </div>
-                    <svg style="fill: var(--primary-color);" xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="15px" width="18px" fill="white"><path d="M5.06,16L4,14.94L12.94,6H8V4.5h7.5V12H14V7.06L5.06,16Z"/></svg>
-                </div>
-                <div class="brand">
-                    <p>02</p>
-                    <div class="brand-text">
-                        <p>brand identify</p>
-                        <p>Build a memororable that stand out.</p>
-                    </div>
-                    <svg style="fill: var(--primary-color);" xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="15px" width="18px" fill="white"><path d="M5.06,16L4,14.94L12.94,6H8V4.5h7.5V12H14V7.06L5.06,16Z"/></svg>
-                </div>
-                <div class="digital">
-                    <p>03</p>
-                    <div class="digital-text">
-                        <p>digital </p>
-                        <p>Create engaging experiences across every platform.</p>
-                    </div>
-                    <svg style="fill: var(--primary-color);" xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="15px" width="18px" fill="white"><path d="M5.06,16L4,14.94L12.94,6H8V4.5h7.5V12H14V7.06L5.06,16Z"/></svg>
-                </div>
-                <div class="dev">
-                    <p>04</p>
-                    <div class="dev-text">
-                        <p>development</p>
-                        <p>Bring your version to life with clean modern code.</p>
-                    </div>
                     <svg style="fill: var(--primary-color);" xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="15px" width="18px" fill="white"><path d="M5.06,16L4,14.94L12.94,6H8V4.5h7.5V12H14V7.06L5.06,16Z"/></svg>
                 </div>
             </div>
