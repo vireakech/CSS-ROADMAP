@@ -17,9 +17,9 @@
             --width:min(1400px,100%);
             --width-padding:20px;
         }
-        html{
+        /* html{
             scroll-behavior: smooth;
-        }
+        } */
         body {
             font-family: "DM Sans", sans-serif;
             background:black;
@@ -32,12 +32,14 @@
             box-sizing: border-box;
         }
         .ctn-navigation{
-            width: min(1400px,100%);
+            display: flex;
+            justify-content: center;
             margin:0px auto;
             position: relative;
 
         }
         .nav-bar{
+
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -129,8 +131,9 @@
             width: min(1400px,100%);
             margin: 0 auto;
             padding: 20px;
-            margin-top: 40px;
+            margin-top: 100px;
             height: 518px;
+
         }
         .poster-cicle-wraper{
             display: flex;
@@ -267,6 +270,7 @@
             
         }
         .work-wraper{
+            width: 100%;
             display: flex;
             justify-content: space-between;
             gap: 50px;
@@ -415,6 +419,61 @@
                 transform: scale(1.1);
             }
         }
+        .service-ctn{
+            width: var(--width);
+            padding: 20px;
+            display: flex;
+            margin: 0 auto;
+        }
+        .ourservices{
+            width: 100%;
+            display: flex;
+            
+            justify-content:space-between;
+        }
+        .wraper-service{
+            width: 300px;
+        }
+        .service-text{
+            color: var(--primary-color);
+            font-size: var(--font-title-size);
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+        .btn-service{
+            margin-top: 30px;
+            display: flex;
+            align-items: center;
+            position: relative;
+            
+        }
+        .learn-more {
+        position: relative;
+        display: inline-block;
+        border: none;
+        color: white;
+        background-color: black;
+        cursor: pointer;
+        text-transform: capitalize;
+        }
+
+        .learn-more::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -10px;
+        width: 120%;            
+        height: 1px;
+        background-color: yellow;
+        transform: scaleX(0);     
+        transform-origin: left;
+        transition: transform 0.2s ease-in-out;
+        transform-origin: center;
+        }
+
+        .learn-more:hover::after {
+        transform: scaleX(1);     
+        }
     </style>
 </head>
 <body>
@@ -428,14 +487,14 @@
             <div class="line"></div>
             <ul>
                 <li>
-                    <a href="#work">Work</a>
+                    <a href="#">Work</a>
                     <a href="#">Services</a>
                     <a href="#">About</a>
                     <a href="#">Journal</a>
                     <a href="#">Contact</a>
                 </li>
             </ul>
-            <div class="btn-nav">
+            <div style="cursor: pointer;" class="btn-nav">
                 <p>Let's Talk</p>
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="15px" width="18px" fill="rgb(183, 207, 0)"><path d="M5.06,16L4,14.94L12.94,6H8V4.5h7.5V12H14V7.06L5.06,16Z"/></svg>
             </div>
@@ -466,7 +525,7 @@
     </section>
     <section class="ctn-logo">
         <div class="wraper-logo">
-            <p class="text-wraper-logo">truthed by the best </p>
+            <p id="work"  class="text-wraper-logo">truthed by the best </p>
             <div class="logo">
                 <img style="height: 40px;" src="google.png" alt="">
                 <img style="width: 30px;" src="apple.png" alt="Apple logo">
@@ -477,13 +536,13 @@
             </div>
         </div>
     </section>
-    <section id="work" class="seclected-work">
+    <section  class="seclected-work">
         <div class="work-wraper">
             <div class="work-text">
                 <p style="font-size: var(--font-title-size);text-transform: uppercase;font-weight: bold;">selected</p>
                 <span style="font-size: var(--font-title-size);text-transform: uppercase;font-weight: bold;color: var(--primary-color);">Work</span>
                 <p style="text-transform: capitalize;margin-top: 30px;">a selection of our latest projects that showcase creativity.innovation and clean design.</p>
-                <div class="work-btn">
+                <div  style="cursor: pointer;" class="work-btn">
                     <button style="text-transform: capitalize;background-color: black;color: white;border: none;">view all projects</button>
                     <svg style="fill: var(--primary-color);" xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="15px" width="18px" fill="white"><path d="M5.06,16L4,14.94L12.94,6H8V4.5h7.5V12H14V7.06L5.06,16Z"/></svg>
                 </div>
@@ -530,11 +589,11 @@
     <section class="service-ctn">
         <div class="ourservices">
             <div class="wraper-service">
-                <p class="sevice-text">our</p>
-                <span>services</span>
-                <p>from concept to launch, we provide end-to-end creative solutions to bring your ideas to life.</p>
+                <p class="service-text">our</p>
+                <span style="font-size: var(--font-title-size);color: var(--primary-color);font-weight: bold;text-transform: uppercase;">services</span>
+                <p style="text-transform: capitalize;margin-top: 30px;">from concept to launch, we provide end-to-end creative solutions to bring your ideas to life.</p>
                 <div class="btn-service">
-                    <button>learn more</button>
+                    <button class="learn-more">learn more</button>
                     <svg style="fill: var(--primary-color);" xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="15px" width="18px" fill="white"><path d="M5.06,16L4,14.94L12.94,6H8V4.5h7.5V12H14V7.06L5.06,16Z"/></svg>
                 </div>
             </div>
