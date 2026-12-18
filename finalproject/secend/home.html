@@ -49,6 +49,7 @@
             background-color: black;
             top: 0;
             padding: 20px;
+            margin: 0 auto;
         }
         .web-name{
             display: flex;
@@ -130,6 +131,7 @@
             margin: 0 auto;
             padding: 20px;
             margin-top: 145px;
+            position: relative;
             height: 518px;
 
         }
@@ -773,11 +775,401 @@
         .footer-title{
             display: flex;
             border-bottom: 1px solid rgb(89, 86, 86);
+            justify-content: space-between;
         }
         .copyright-footer{
             display: flex;
             justify-content: space-between;
             margin-top: 20px;
+        }
+        .contact-footer img{
+            width: 30px;
+            height: 30px;
+            cursor: pointer;
+            
+        }
+        .contact-footer{
+            width: 200px;
+            display: flex;
+            justify-content: space-between;
+        }
+        @media (max-width: 900px) {
+            :root {
+                --font-title-size: 48px;
+                --width-padding: 24px;
+            }
+
+            .nav-bar {
+                right: 0;
+                padding: 16px 24px;
+            }
+
+            .nav-bar ul,
+            .list-navigation,
+            .line {
+                display: none;
+            }
+
+            .poster-cicle-section {
+                height: auto;
+                margin-top: 100px;
+                padding: 24px;
+            }
+
+            .poster-cicle-wraper {
+                height: auto;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 36px;
+            }
+
+            .dis-cicle,
+            .intro-dis-cicle,
+            .text-cicle {
+                width: 100%;
+            }
+
+            .intro-dis-cicle p,
+            .intro-dis-cicle span {
+                font-size: 56px;
+            }
+
+            .text-cicle {
+                max-width: 500px;
+            }
+
+            .btn-cicle {
+                justify-content: flex-start;
+                gap: 16px;
+                margin-right: 0;
+            }
+
+            .img-cicle {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .img-cicle img {
+                width: min(100%, 440px) !important;
+                height: auto !important;
+                aspect-ratio: 1;
+                margin: 0 !important;
+            }
+
+            .wraper-logo {
+                flex-direction: column;
+                gap: 24px;
+            }
+
+            .text-wraper-logo {
+                border-right: 0;
+                padding-right: 0;
+                margin-right: 0;
+            }
+
+            .logo {
+                width: 100%;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 28px;
+            }
+
+            .logo img {
+                width: auto !important;
+                height: auto !important;
+                max-width: 80px;
+                max-height: 44px;
+            }
+
+            .seclected-work {
+                width: 100%;
+            }
+
+            .work-wraper,
+            .ourservices {
+                flex-direction: column;
+                gap: 36px;
+            }
+
+            .work-text,
+            .img-work,
+            .wraper-service,
+            .concept-service {
+                width: 100%;
+            }
+
+            .img-wraper {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 20px;
+                margin-left: 0;
+            }
+
+            .building,
+            .product,
+            .phone,
+            .stone {
+                width: 100%;
+                min-width: 0;
+            }
+
+            article img {
+                height: 220px;
+                object-fit: cover;
+            }
+
+            .building-text svg,
+            .product-text svg,
+            .phone-text svg,
+            .stone-text svg {
+                right: 12px;
+            }
+
+            .strategy,
+            .brand,
+            .dev,
+            .digital {
+                width: 100%;
+                gap: 24px;
+            }
+
+            .strategy-text,
+            .brand-text,
+            .dev-text,
+            .digital-text {
+                flex: 1;
+                min-width: 0;
+            }
+
+            .purpose-ctn {
+                height: auto;
+            }
+
+            .purpose-wraper {
+                flex-direction: column;
+            }
+
+            .purpose-text,
+            .purpost-img {
+                width: 100%;
+            }
+
+            .purpose-text-wraper {
+                width: auto;
+                margin: 24px;
+            }
+
+            .purpost-img img {
+                width: 100% !important;
+                height: auto !important;
+            }
+
+            .process-wraper {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 24px;
+            }
+
+            .process-title {
+                width: 100%;
+            }
+
+            .line-process {
+                flex-direction: column;
+                gap: 24px;
+            }
+
+            .line-process::after {
+                display: none;
+            }
+
+            .discover,
+            .create,
+            .launch {
+                width: 100%;
+                margin-top: 0;
+            }
+
+            .discover svg,
+            .create svg,
+            .launch svg {
+                margin: 0 0 16px;
+            }
+
+            .discover p,
+            .create p,
+            .launch p {
+                text-align: left !important;
+            }
+
+            .speech {
+                width: 100%;
+            }
+
+            .speech svg {
+                width: 48px;
+                height: 48px;
+            }
+
+            .speech-text,
+            .close-qiout {
+                margin-top: 0 !important;
+            }
+
+            .pf-wraper {
+                justify-content: space-between;
+                gap: 24px;
+            }
+
+            .contact-word {
+                gap: 24px;
+            }
+
+            .contact-title p {
+                width: auto !important;
+                font-size: 30px !important;
+            }
+
+            .contact-text p {
+                width: auto !important;
+            }
+        }
+
+        @media (max-width: 600px) {
+            :root {
+                --font-title-size: 38px;
+                --width-padding: 20px;
+            }
+
+            .nav-bar {
+                padding: 14px 20px;
+            }
+
+            .f-name,
+            .s-name,
+            .title-dot {
+                font-size: 26px;
+            }
+
+            .poster-cicle-section {
+                margin-top: 88px;
+                padding: 20px;
+            }
+
+            .poster-cicle-wraper {
+                gap: 28px;
+            }
+
+            .text-title-cicle {
+                font-size: 13px;
+                letter-spacing: 3px;
+            }
+
+            .intro-dis-cicle p,
+            .intro-dis-cicle span {
+                font-size: clamp(36px, 10vw, 48px);
+            }
+
+            .text-cicle {
+                font-size: 16px;
+            }
+
+            .img-cicle img {
+                max-width: 340px;
+            }
+
+            .logo {
+                gap: 20px;
+            }
+
+            .seclected-work,
+            .service-ctn,
+            .process,
+            .wraper-speech,
+            .pf,
+            .contact-wraper,
+            .footer-wraper {
+                padding: 20px;
+            }
+
+            .work-wraper,
+            .ourservices {
+                gap: 28px;
+            }
+
+            .img-wraper {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 18px;
+            }
+
+            article img {
+                height: 220px;
+            }
+
+            .strategy,
+            .brand,
+            .dev,
+            .digital {
+                gap: 14px;
+            }
+
+            .strategy > p,
+            .brand > p,
+            .dev > p,
+            .digital > p {
+                font-size: 32px !important;
+            }
+
+            .purpose-text-wraper {
+                margin: 20px;
+            }
+
+            .process-intro {
+                font-size: 38px;
+            }
+
+            .speech {
+                gap: 8px;
+            }
+
+            .speech svg {
+                width: 32px;
+                height: 32px;
+            }
+
+            .speech-text p {
+                font-size: 17px !important;
+            }
+
+            .pf-wraper,
+            .ctn-contact,
+            .contact-word,
+            .footer-title,
+            .copyright-footer {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 20px;
+            }
+
+            .btn-pf {
+                align-self: flex-end;
+            }
+
+            .contact-title p {
+                border-right: 0 !important;
+                font-size: 28px !important;
+            }
+
+            .contact-text p {
+                font-size: 16px !important;
+            }
+
+            .footer-title > .footer-text {
+                width: 100% !important;
+            }
+
+            .contact-footer {
+                max-width: 100%;
+            }
         }
     </style>
 </head>
@@ -791,7 +1183,7 @@
             </div>
             <div class="line"></div>
             <ul>
-                <li>
+                <li class="list-navigation">
                     <a href="#">Work</a>
                     <a href="#">Services</a>
                     <a href="#">About</a>
@@ -812,8 +1204,9 @@
                     <div class="text-title-cicle">creative studio</div>
                 </div>
                 <div class="intro-dis-cicle">
-                    <p style="animation: opacity-tran 1s ease-in-out infinite alternate;">we make digital feel</p>
-                    <span style="animation: opacity-tran 1s ease-in-out infinite alternate;">defferrent.</span>
+                    <p style="animation: opacity-tran 1s ease-in-out infinite alternate;">we make digital feel
+                    </p>
+                        <span style="animation: opacity-tran 1s ease-in-out infinite alternate;">defferrent.</span>
                 </div>
                 <div class="text-cicle">
                     <p>NOVA Studio is a creative agency focused on building stunning digital experiences for modern brands.</p>
@@ -987,15 +1380,15 @@
     <section class="sentent-speech-ctn">
         <div class="wraper-speech">
             <div class="speech">
-                <div  class="open-qiout">
+                <div style="animation: appear linear both;animation-range: entry 0 cover 20%;animation-timeline: view();"  class="open-qiout">
                     <svg xmlns="http://www.w3.org/2000/svg" fill="yellow" width="5em" height="5em" viewBox="0 0 64 64" version="1.1" xml:space="preserve" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2" aria-hidden="true" focusable="false">
                     <path d="M27.194,12l0,8.025c-2.537,0.14 -4.458,0.603 -5.761,1.39c-1.304,0.787 -2.22,2.063 -2.749,3.829c-0.528,1.766 -0.793,4.292 -0.793,7.579l9.303,0l0,19.145l-19.081,0l0,-18.201c0,-7.518 1.612,-13.025 4.836,-16.522c3.225,-3.497 7.973,-5.245 14.245,-5.245Zm28.806,0l0,8.025c-2.537,0.14 -4.457,0.586 -5.761,1.338c-1.304,0.751 -2.247,2.028 -2.828,3.829c-0.581,1.8 -0.872,4.344 -0.872,7.631l9.461,0l0,19.145l-19.186,0l0,-18.201c0,-7.518 1.603,-13.025 4.809,-16.522c3.207,-3.497 7.999,-5.245 14.377,-5.245Z" style="fill-rule:nonzero"/>
                     </svg>
                 </div>
-                <div style="margin-top: 50px;" class="speech-text">
+                <div style="margin-top: 50px;animation: appear linear both;animation-timeline: view();animation-range: entry 0 cover 20%;" class="speech-text">
                     <p style="font-size: 20px;font-style: italic;;">NOVA Studio deliverd beyond our expectations.Thier creativity and prfessionalism are unmatched.</p>
                 </div>
-                <div style="margin-top: 100px;" class="close-qiout">
+                <div style="margin-top: 100px;animation: appear linear both;animation-range: entry 0 cover 20%;animation-timeline: view();" class="close-qiout">
                     <svg xmlns="http://www.w3.org/2000/svg" fill="yellow" width="5em" height="5em" viewBox="0 0 64 64" version="1.1" xml:space="preserve" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2" aria-hidden="true" focusable="false">
                     <path d="M36.806,51.968l0,-8.026c2.537,-0.14 4.458,-0.604 5.761,-1.391c1.304,-0.786 2.22,-2.063 2.749,-3.829c0.528,-1.766 0.793,-4.293 0.793,-7.581l-9.303,0l0,-19.147l19.081,0l0,18.203c0,7.519 -1.612,13.028 -4.836,16.525c-3.225,3.497 -7.973,5.246 -14.245,5.246Zm-28.806,0l0,-8.026c2.537,-0.14 4.457,-0.586 5.761,-1.338c1.304,-0.752 2.247,-2.029 2.828,-3.83c0.581,-1.801 0.872,-4.345 0.872,-7.633l-9.461,0l0,-19.147l19.186,0l0,18.203c0,7.519 -1.603,13.028 -4.809,16.525c-3.207,3.497 -7.999,5.246 -14.377,5.246Z" style="fill-rule:nonzero"/>
                     </svg>
@@ -1006,22 +1399,22 @@
     <section class="pf">
         <div class="pf-wraper">
             <div class="img-pf">
-                <img style="width: 50px;height: 50px;border-radius: 50%;" src="ching change.jpg" alt="">
+                <img style="width: 50px;height: 50px;border-radius: 50%;animation: appear linear both;animation-range: cover 20% entry 0;animation-timeline: view();" src="ching change.jpg" alt="">
                 <div class="name-position">
-                    <p style="text-transform: capitalize;">nhoa keavirekech</p>
-                    <p>CEO,Zenith</p>
+                    <p style="text-transform: capitalize;animation: appear linear both;animation-range: entry 0 cover 20%;animation-timeline: view();">nhoa keavirekech</p>
+                    <p style="animation: appear linear both;animation-timeline: view();animation-range: cover 20% entry 0;">CEO,Zenith</p>
                 </div>
             </div>
-            <div class="btn-pf">
+            <div style="animation: appear linear both;animation-timeline: view();animation-range: entry 0 cover 20%;" class="btn-pf">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px" fill="#999999"><path d="M6.88,10.75l4.19,4.19L10,16L4,10l6-6l1.06,1.06L6.88,9.25H16v1.5H6.88Z"/></svg>
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px" fill="#999999"><path d="M13.13,10.75H4V9.25h9.13L8.94,5.06L10,4l6,6l-6,6L8.94,14.94l4.19-4.19Z"/></svg>
             </div>
         </div>
     </section>
-    <section class="contact">
+    <section style="animation: appear linear both;animation-range: entry 0% cover 20%;animation-timeline: view();" class="contact">
         <div class="contact-wraper">
             <div class="ctn-contact">
-                <div class="contact-word">
+                <div  class="contact-word">
                     <div class="contact-title">
                         <p style="width: 400px;color: black;text-transform: uppercase;font-weight: bolder;font-size: 40px;display: flex;border-right: 2px solid black;">have a good project in mind?</p>
                     </div>
@@ -1044,10 +1437,10 @@
                     <p style="text-transform: capitalize;">creative studio for a better tommorrow</p>
                 </div>
                 <div class="contact-footer">
-                    <img src="" alt="">
-                    <img src="" alt="">
-                    <img src="" alt="">
-                    <img src="" alt="">
+                    <img src="https://i.pinimg.com/736x/64/88/0b/64880b9b0fe5b53bbe3f7280d262b33f.jpg" alt="link to our git hub">
+                    <img src="https://i.pinimg.com/736x/1b/ec/66/1bec66ede947b126a5b4643a981d41df.jpg" alt="">
+                    <img src="https://i.pinimg.com/736x/23/6a/4e/236a4e7b01a79e5c18001dec5229865c.jpg" alt="">
+                    <img src="https://i.pinimg.com/1200x/fa/98/3a/fa983a2e5a92b0d949dc434a7eaa8ba3.jpg" alt="">
                 </div>
             </div>
             <div  class="copyright-footer">
